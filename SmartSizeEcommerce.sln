@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSizeEcommerce", "SmartSize.Ecommerce.API\SmartSizeEcommerce.csproj", "{92532325-A84F-48FB-96D9-A4977D50A2F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92532325-A84F-48FB-96D9-A4977D50A2F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92532325-A84F-48FB-96D9-A4977D50A2F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92532325-A84F-48FB-96D9-A4977D50A2F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92532325-A84F-48FB-96D9-A4977D50A2F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {108F7B0C-29E7-4A41-98E6-372CC345D350}
+	EndGlobalSection
+EndGlobal
